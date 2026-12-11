@@ -2,31 +2,239 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Ecology</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 4: Ecology — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<body>
-    <h1>Ecology</h1>
-    <h2>Species, Communities, and Ecosystems</h2>
-    <p>Definitions and interactions.</p>
-    <h2>Key Concepts</h2>
-<ul>
-    <li>Definitions of species, communities, and ecosystems.</li>
-    <li>Energy flow through food chains and webs.</li>
-    <li>Carbon cycling and its importance in ecosystems.</li>
-</ul>
-<h2>Applications</h2>
-<p>Understanding ecological principles is essential for conservation efforts and environmental management.</p>
-<h2>Study Techniques</h2>
-<ul>
-    <li>Use diagrams to illustrate energy flow and carbon cycling.</li>
-    <li>Review case studies on ecological interactions.</li>
-    <li>Practice with past IB exam questions on ecology.</li>
-</ul>
-    <h2>Energy Flow</h2>
-    <p>How energy flows through ecosystems and food chains.</p>
-    <div style="width: 200px; height: 200px; border: 1px solid black;">
-        Insert diagram of a food web.
-    </div>
+<body data-topic-id="ecology">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link is-active" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link is-active" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 4 &bull; IB Biology Core</span>
+                    <h1>Ecology</h1>
+                    <p class="hero-subtitle">
+                        Trace how solar energy enters ecosystems and dissipates across trophic levels while carbon
+                        cycles continuously between atmosphere, biosphere, lithosphere, and oceans.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>Trophic Energy Pyramid (10% Rule) &amp; Carbon Cycle</h2>
+                        <p style="margin-bottom: 0;">Energy flows one way (lost as heat), whereas carbon is recycled across major reservoirs.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 4.2 &amp; 4.3</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 840 430" role="img" aria-labelledby="eco-svg-title eco-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="eco-svg-title">Energy Pyramid and Carbon Cycle Diagram</title>
+                        <desc id="eco-svg-desc">Left panel shows a four-level trophic energy pyramid demonstrating the 10 percent transfer rule from 10,000 kJ in producers down to 10 kJ in tertiary consumers, with 90 percent lost as heat. Right panel shows the carbon cycle with atmospheric CO2, photosynthesis, respiration, decomposition, and fossil fuel combustion.</desc>
+
+                        <!-- Left Panel: 10% Energy Pyramid -->
+                        <rect x="18" y="20" width="385" height="390" rx="14" fill="#0b1d19" stroke="#10b981" stroke-opacity="0.35"/>
+                        <text x="210" y="48" text-anchor="middle" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Energy Pyramid (10% Transfer Rule)</text>
+                        <text x="210" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">kJ m&#8315;&sup2; yr&#8315;&sup1; &bull; ~90% lost as heat / respiration</text>
+
+                        <!-- Level 4: Tertiary Consumers -->
+                        <polygon points="182,95 238,95 256,150 164,150" fill="#3b0764" stroke="#c084fc" stroke-width="2"/>
+                        <text x="210" y="121" text-anchor="middle" fill="#f3e8ff" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">10 kJ</text>
+                        <text x="210" y="138" text-anchor="middle" fill="#e9d5ff" font-family="Inter, sans-serif" font-size="10">Tertiary</text>
+
+                        <!-- Level 3: Secondary Consumers -->
+                        <polygon points="154,156 266,156 290,214 130,214" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="210" y="182" text-anchor="middle" fill="#ecfeff" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">100 kJ</text>
+                        <text x="210" y="200" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11">Secondary Consumers</text>
+
+                        <!-- Level 2: Primary Consumers -->
+                        <polygon points="120,220 300,220 326,282 94,282" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+                        <text x="210" y="248" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">1,000 kJ</text>
+                        <text x="210" y="268" text-anchor="middle" fill="#a7f3d0" font-family="Inter, sans-serif" font-size="11.5">Primary Consumers (Herbivores)</text>
+
+                        <!-- Level 1: Producers -->
+                        <polygon points="84,288 336,288 366,354 54,354" fill="#14532d" stroke="#a3e635" stroke-width="2.2"/>
+                        <text x="210" y="317" text-anchor="middle" fill="#f7fee7" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">10,000 kJ</text>
+                        <text x="210" y="338" text-anchor="middle" fill="#d9f99d" font-family="Inter, sans-serif" font-size="12">Producers (Autotrophs &bull; Sunlight)</text>
+
+                        <!-- 10% Arrows & Heat Loss Callouts -->
+                        <path d="M 342 308 Q 372 280 335 256" fill="none" stroke="#fb7185" stroke-width="2" stroke-dasharray="4 3"/>
+                        <text x="348" y="246" fill="#fda4af" font-family="JetBrains Mono, monospace" font-size="10">Heat -90%</text>
+                        <text x="210" y="384" text-anchor="middle" fill="#a3e635" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Only ~10% energy transfers up each trophic step</text>
+
+                        <!-- Right Panel: Carbon Cycle -->
+                        <rect x="421" y="20" width="401" height="390" rx="14" fill="#0b1d19" stroke="#22d3ee" stroke-opacity="0.35"/>
+                        <text x="621" y="48" text-anchor="middle" fill="#10b981" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Carbon Cycle Fluxes</text>
+                        <text x="621" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">Photosynthesis &harr; Respiration &amp; Combustion</text>
+
+                        <!-- Reservoir 1: Atmospheric CO2 -->
+                        <rect x="526" y="88" width="190" height="50" rx="10" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="621" y="111" text-anchor="middle" fill="#ecfeff" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">Atmospheric CO&#8322;</text>
+                        <text x="621" y="128" text-anchor="middle" fill="#a5f3fc" font-family="JetBrains Mono, monospace" font-size="11">Carbon Sink / Pool</text>
+
+                        <!-- Reservoir 2: Plants / Producers -->
+                        <rect x="444" y="205" width="150" height="54" rx="10" fill="#064e3b" stroke="#a3e635" stroke-width="2"/>
+                        <text x="519" y="229" text-anchor="middle" fill="#f7fee7" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Producers (Plants)</text>
+                        <text x="519" y="247" text-anchor="middle" fill="#d9f99d" font-family="Inter, sans-serif" font-size="11">Organic C biomass</text>
+
+                        <!-- Reservoir 3: Consumers & Decomposers -->
+                        <rect x="648" y="205" width="152" height="54" rx="10" fill="#132a24" stroke="#34d399" stroke-width="2"/>
+                        <text x="724" y="229" text-anchor="middle" fill="#ecfdf5" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Consumers</text>
+                        <text x="724" y="247" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">&amp; Saprotrophs</text>
+
+                        <!-- Reservoir 4: Fossil Fuels / Peat -->
+                        <rect x="526" y="325" width="190" height="52" rx="10" fill="#27272a" stroke="#fbbf24" stroke-width="2"/>
+                        <text x="621" y="348" text-anchor="middle" fill="#fef3c7" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Fossil Fuels &amp; Peat</text>
+                        <text x="621" y="366" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="11">Long-term lithosphere store</text>
+
+                        <!-- Arrows -->
+                        <!-- Photosynthesis: Atm CO2 -> Plants -->
+                        <line x1="548" y1="138" x2="508" y2="198" stroke="#a3e635" stroke-width="2.4"/>
+                        <polygon points="504,204 505,192 515,198" fill="#a3e635"/>
+                        <text x="438" y="169" fill="#a3e635" font-family="Inter, sans-serif" font-size="11" font-weight="600">Photosynthesis</text>
+
+                        <!-- Feeding: Plants -> Consumers -->
+                        <line x1="594" y1="232" x2="640" y2="232" stroke="#34d399" stroke-width="2.2"/>
+                        <polygon points="647,232 637,227 637,237" fill="#34d399"/>
+                        <text x="621" y="222" text-anchor="middle" fill="#34d399" font-family="Inter, sans-serif" font-size="10.5">Feeding</text>
+
+                        <!-- Respiration: Consumers -> Atm CO2 -->
+                        <line x1="724" y1="205" x2="682" y2="144" stroke="#22d3ee" stroke-width="2.2"/>
+                        <polygon points="678,138 688,144 678,150" fill="#22d3ee"/>
+                        <text x="716" y="169" fill="#22d3ee" font-family="Inter, sans-serif" font-size="11" font-weight="600">Cell Respiration</text>
+
+                        <!-- Fossilization: Plants/Consumers -> Fossil Fuels -->
+                        <line x1="532" y1="259" x2="564" y2="318" stroke="#a8c7bf" stroke-width="1.8" stroke-dasharray="5 3"/>
+                        <polygon points="567,324 558,317 568,313" fill="#a8c7bf"/>
+                        <text x="454" y="295" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="10.5">Fossilization</text>
+
+                        <!-- Combustion: Fossil Fuels -> Atm CO2 -->
+                        <path d="M 716 346 Q 804 295 796 185 Q 792 122 724 114" fill="none" stroke="#fbbf24" stroke-width="2.2"/>
+                        <polygon points="717,113 727,109 726,119" fill="#fbbf24"/>
+                        <text x="752" y="295" fill="#fbbf24" font-family="Inter, sans-serif" font-size="11" font-weight="600">Combustion</text>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Energy pyramids are always upright because energy diminishes by ~90% per level (lost as heat from cellular respiration), whereas matter like carbon is conserved and cycled.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. Species &amp; Ecosystems</h3>
+                        <p>A species is a group of organisms that can interbreed to produce fertile offspring; a community includes all interacting populations; an ecosystem adds the abiotic environment.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Energy Flow</h3>
+                        <p>Sunlight drives autotrophic carbon fixation. Chemical energy moves through food webs, with only ~10% converted into biomass at each higher trophic level.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Carbon &amp; Climate</h3>
+                        <p>Photosynthesis and ocean dissolution absorb CO&#8322;, while respiration, decomposition, and fossil fuel combustion return CO&#8322;, enhancing the greenhouse effect.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>Energy is NOT recycled in ecosystems</strong>
+                        <p>State clearly that nutrients (like carbon and nitrogen) are recycled, whereas energy enters as light and exits permanently as heat.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Use stepped pyramids, not triangles</strong>
+                        <p>When sketching IB pyramids of energy, draw horizontal stepped bars proportional to energy values with units (<span class="mono">kJ m&#8315;&sup2; yr&#8315;&sup1;</span>).</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Saprotrophs vs. detritivores</strong>
+                        <p>Detritivores (e.g., earthworms) ingest dead organic matter internally; saprotrophs (fungi, bacteria) secrete enzymes externally and absorb nutrients.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>Mesocosms, Ocean Acidification &amp; Conservation</h3>
+                    <p>
+                        <strong>Closed Mesocosms:</strong> Sealed ecosystems demonstrate sustainability when autotrophs, saprotrophs, water, and light energy remain balanced without external nutrient inputs.
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>Marine Carbon &amp; Coral Reefs:</strong> Elevated atmospheric CO&#8322; dissolves into seawater to form carbonic acid, lowering ocean pH and reducing carbonate ions needed by calcifying corals and mollusks.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../Genetics/index.html">
+                <span class="pager-dir">&larr; Previous Topic</span>
+                <span class="pager-title">Topic 3: Genetics</span>
+            </a>
+            <a class="pager-link pager-next" href="../Evolution_and_Biodiversity/index.html">
+                <span class="pager-dir">Next Topic &rarr;</span>
+                <span class="pager-title">Topic 5: Evolution &amp; Biodiversity</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 4: Ecology &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>

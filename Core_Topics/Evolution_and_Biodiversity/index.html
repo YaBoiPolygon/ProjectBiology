@@ -2,27 +2,241 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Evolution and Biodiversity</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 5: Evolution and Biodiversity — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<body>
-    <h1>Evolution and Biodiversity</h1>
-    <h2>Key Concepts</h2>
-<ul>
-    <li>Evidence for evolution: fossil records, comparative anatomy, molecular biology.</li>
-    <li>Natural selection and adaptation.</li>
-    <li>Biodiversity and its importance in ecosystems.</li>
-</ul>
-<h2>Applications</h2>
-<p>Understanding evolution is crucial for fields like conservation biology and medicine.</p>
-<h2>Study Techniques</h2>
-<ul>
-    <li>Use phylogenetic trees to understand evolutionary relationships.</li>
-    <li>Review case studies on species adaptation.</li>
-    <li>Practice with past IB exam questions on evolution.</li>
-</ul>
-    <div style="width: 200px; height: 200px; border: 1px solid black;">
-        Insert diagram showing evolutionary relationships.
-    </div>
+<body data-topic-id="evolution">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link is-active" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link is-active" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 5 &bull; IB Biology Core</span>
+                    <h1>Evolution and Biodiversity</h1>
+                    <p class="hero-subtitle">
+                        Examine how heritable variation and differential survival drive natural selection,
+                        and how molecular and morphological data organize species into evolutionary clades.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>Phylogenetic Cladogram &amp; Natural Selection</h2>
+                        <p style="margin-bottom: 0;">Branching cladistic nodes mark common ancestors while selective pressures shift allele frequencies over generations.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 5.2 &amp; 5.4</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 840 430" role="img" aria-labelledby="evo-svg-title evo-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="evo-svg-title">Phylogenetic Cladogram and Natural Selection Diagram</title>
+                        <desc id="evo-svg-desc">Left panel shows a vertebrate cladogram branching at derived traits like jaws, lungs, amniotic egg, and hair across shark, frog, lizard, bird, and mammal. Right panel illustrates natural selection across three steps: variation in beetle coloration, selective predation, and increased adaptive frequency in later generations.</desc>
+
+                        <!-- Left Panel: Cladogram -->
+                        <rect x="18" y="20" width="402" height="390" rx="14" fill="#0b1d19" stroke="#10b981" stroke-opacity="0.35"/>
+                        <text x="219" y="48" text-anchor="middle" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Vertebrate Cladogram</text>
+                        <text x="219" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">Nodes = Speciation / Common Ancestor</text>
+
+                        <!-- Main Trunk -->
+                        <line x1="65" y1="352" x2="310" y2="115" stroke="#10b981" stroke-width="3.5" stroke-linecap="round"/>
+
+                        <!-- Branches -->
+                        <line x1="100" y1="318" x2="100" y2="105" stroke="#22d3ee" stroke-width="2.5"/>
+                        <line x1="158" y1="262" x2="158" y2="105" stroke="#22d3ee" stroke-width="2.5"/>
+                        <line x1="216" y1="206" x2="216" y2="105" stroke="#22d3ee" stroke-width="2.5"/>
+                        <line x1="274" y1="150" x2="274" y2="105" stroke="#a3e635" stroke-width="2.5"/>
+                        <line x1="310" y1="115" x2="345" y2="105" stroke="#a3e635" stroke-width="2.5"/>
+
+                        <!-- Taxa Labels -->
+                        <text x="100" y="96" text-anchor="middle" fill="#ecfdf5" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Shark</text>
+                        <text x="158" y="96" text-anchor="middle" fill="#ecfdf5" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Frog</text>
+                        <text x="216" y="96" text-anchor="middle" fill="#ecfdf5" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Lizard</text>
+                        <text x="274" y="96" text-anchor="middle" fill="#d9f99d" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Bird</text>
+                        <text x="352" y="96" text-anchor="middle" fill="#d9f99d" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">Mammal</text>
+
+                        <!-- Nodes & Derived Traits -->
+                        <circle cx="100" cy="318" r="5" fill="#10b981"/>
+                        <text x="122" y="330" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="10.5">Vertebrae + Jaws</text>
+
+                        <circle cx="158" cy="262" r="5" fill="#10b981"/>
+                        <text x="176" y="274" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="10.5">Four Limbs + Lungs</text>
+
+                        <circle cx="216" cy="206" r="5" fill="#22d3ee"/>
+                        <text x="234" y="218" fill="#a5f3fc" font-family="JetBrains Mono, monospace" font-size="10.5">Amniotic Egg (Clade)</text>
+
+                        <circle cx="274" cy="150" r="5" fill="#a3e635"/>
+                        <text x="290" y="162" fill="#d9f99d" font-family="JetBrains Mono, monospace" font-size="10.5">Endothermy / Hair</text>
+
+                        <!-- Highlighted Clade Box -->
+                        <rect x="200" y="78" width="194" height="146" rx="10" fill="#22d3ee" fill-opacity="0.06" stroke="#22d3ee" stroke-dasharray="5 4"/>
+                        <text x="297" y="384" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11.5">Dashed box = monophyletic Amniote clade</text>
+
+                        <!-- Right Panel: Natural Selection -->
+                        <rect x="434" y="20" width="388" height="390" rx="14" fill="#0b1d19" stroke="#22d3ee" stroke-opacity="0.35"/>
+                        <text x="628" y="48" text-anchor="middle" fill="#10b981" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Mechanism of Natural Selection</text>
+                        <text x="628" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">Variation &rarr; Selection Pressure &rarr; Adaptation</text>
+
+                        <!-- Stage 1: Variation -->
+                        <rect x="460" y="88" width="336" height="82" rx="10" fill="#082422" stroke="#10b981" stroke-opacity="0.6"/>
+                        <text x="478" y="110" fill="#34d399" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">1. Heritable Variation (Mutation + Meiosis)</text>
+                        <circle cx="496" cy="140" r="11" fill="#a3e635"/>
+                        <circle cx="534" cy="140" r="11" fill="#fb7185"/>
+                        <circle cx="572" cy="140" r="11" fill="#a3e635"/>
+                        <circle cx="610" cy="140" r="11" fill="#fb7185"/>
+                        <circle cx="648" cy="140" r="11" fill="#fb7185"/>
+                        <text x="730" y="144" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">Mixed phenotypes</text>
+
+                        <!-- Arrow 1 -->
+                        <line x1="628" y1="170" x2="628" y2="195" stroke="#22d3ee" stroke-width="2.2"/>
+                        <polygon points="628,200 623,190 633,190" fill="#22d3ee"/>
+
+                        <!-- Stage 2: Selective Pressure -->
+                        <rect x="460" y="202" width="336" height="82" rx="10" fill="#0b2835" stroke="#22d3ee" stroke-opacity="0.6"/>
+                        <text x="478" y="224" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">2. Differential Survival (Selection Pressure)</text>
+                        <circle cx="496" cy="254" r="11" fill="#a3e635"/>
+                        <circle cx="534" cy="254" r="11" fill="#fb7185" opacity="0.35"/>
+                        <line x1="526" y1="246" x2="542" y2="262" stroke="#fb7185" stroke-width="2.2"/>
+                        <circle cx="572" cy="254" r="11" fill="#a3e635"/>
+                        <circle cx="610" cy="254" r="11" fill="#fb7185" opacity="0.35"/>
+                        <line x1="602" y1="246" x2="618" y2="262" stroke="#fb7185" stroke-width="2.2"/>
+                        <text x="712" y="258" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11">Camouflaged survive</text>
+
+                        <!-- Arrow 2 -->
+                        <line x1="628" y1="284" x2="628" y2="309" stroke="#a3e635" stroke-width="2.2"/>
+                        <polygon points="628,314 623,304 633,304" fill="#a3e635"/>
+
+                        <!-- Stage 3: Allele Frequency Shift -->
+                        <rect x="460" y="316" width="336" height="78" rx="10" fill="#132512" stroke="#a3e635" stroke-opacity="0.7"/>
+                        <text x="478" y="338" fill="#a3e635" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">3. Inheritance Shifts Population Alleles</text>
+                        <circle cx="496" cy="366" r="11" fill="#a3e635"/>
+                        <circle cx="534" cy="366" r="11" fill="#a3e635"/>
+                        <circle cx="572" cy="366" r="11" fill="#a3e635"/>
+                        <circle cx="610" cy="366" r="11" fill="#a3e635"/>
+                        <circle cx="648" cy="366" r="11" fill="#fb7185"/>
+                        <text x="728" y="370" text-anchor="middle" fill="#d9f99d" font-family="Inter, sans-serif" font-size="11">Higher fitness trait</text>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Notice that individuals do not "evolve" during their lifetime; rather, differential survival and reproduction alter allele frequencies across generations of a population.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. Evidence for Evolution</h3>
+                        <p>Fossil strata record transitional forms; homologous pentadactyl limbs reveal divergent evolution; DNA/amino acid sequence comparisons quantify molecular relatedness.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Natural Selection</h3>
+                        <p>Overproduction of offspring leads to competition. Individuals with advantageous heritable alleles leave more offspring, increasing allele frequency over time.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Cladistics &amp; Classification</h3>
+                        <p>Cladograms group organisms strictly by shared derived traits and common ancestry rather than superficial analogous similarities.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>Never write "species adapted because they needed to"</strong>
+                        <p>Mutations occur randomly <em>before</em> selection. Environmental pressure selects existing heritable variation—it does not induce helpful mutations.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Homologous vs. analogous structures</strong>
+                        <p>Homologous structures share anatomy from a common ancestor (bat wing vs. whale flipper); analogous structures arise via convergent evolution (bird wing vs. insect wing).</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Molecular clocks rely on neutral mutation rates</strong>
+                        <p>Comparing conserved genes (e.g., cytochrome c or rRNA) estimates divergence times when mutations accumulate steadily.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>Antibiotic Resistance &amp; Biodiversity Conservation</h3>
+                    <p>
+                        <strong>Antibiotic Resistance in Bacteria:</strong> Incomplete or excessive antibiotic use eliminates susceptible bacteria while resistant mutants survive, multiply, and share resistance plasmids via conjugation.
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>Phylogenetic Conservation:</strong> DNA barcoding and cladistic analysis help conservationists protect evolutionarily distinct lineages and preserve genetic diversity within fragmented habitats.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../Ecology/index.html">
+                <span class="pager-dir">&larr; Previous Topic</span>
+                <span class="pager-title">Topic 4: Ecology</span>
+            </a>
+            <a class="pager-link pager-next" href="../Human_Physiology/index.html">
+                <span class="pager-dir">Next Topic &rarr;</span>
+                <span class="pager-title">Topic 6: Human Physiology</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 5: Evolution and Biodiversity &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>

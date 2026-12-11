@@ -2,52 +2,297 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Cell Biology</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 1: Cell Biology — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<nav class="dirt-effect">
-    <a href="../../index.html">Home</a>
-    <a href="../Molecular_Biology/index.html">Molecular Biology</a>
-    <a href="../Genetics/index.html">Genetics</a>
-    <a href="../Ecology/index.html">Ecology</a>
-    <a href="../Evolution_and_Biodiversity/index.html">Evolution and Biodiversity</a>
-    <a href="../Human_Physiology/index.html">Human Physiology</a>
-</nav>
-<div class="content">
-    <h1>Cell Biology</h1>
-    <h2>Cell Theory</h2>
-    <p>All living organisms are composed of one or more cells; the cell is the basic unit of life; all cells arise from pre-existing cells.</p>
-    <h2>Prokaryotic vs. Eukaryotic Cells</h2>
-    <p>Differences in structure and function.</p>
-    <h2>Key Organelles</h2>
-    <p>Functions of the nucleus, mitochondria, ribosomes, endoplasmic reticulum, Golgi apparatus, lysosomes, and chloroplasts.</p>
-    <h2>Real-World Applications</h2>
-    <p>Stem cell therapy, genetic engineering (CRISPR), cancer research, and vaccine development.</p>
-    <h2>Cell Structure and Function</h2>
-    <p>Cells are the basic unit of life, and they come in two main types: prokaryotic and eukaryotic. Prokaryotic cells are simpler and do not have a nucleus, while eukaryotic cells have a defined nucleus and organelles. Understanding the structure of cells is crucial for grasping how they function.</p>
-    <p>Key organelles include the nucleus, which houses DNA; mitochondria, known as the powerhouse of the cell; ribosomes, which synthesize proteins; and the endoplasmic reticulum, which helps in the synthesis of proteins and lipids.</p>
-    <h2>Real-World Applications</h2>
-    <p>Cell biology has numerous applications in medicine and biotechnology. For instance, stem cell therapy is a groundbreaking approach to treating various diseases, including cancer and degenerative conditions. Genetic engineering techniques, such as CRISPR, allow scientists to modify genes, offering potential cures for genetic disorders.</p>
-    <h2>Case Study: CRISPR Gene Editing</h2>
-    <p>CRISPR technology has revolutionized genetic research by allowing precise edits to DNA. This technique has applications in agriculture, where it can be used to create crops that are resistant to pests, as well as in medicine, where it holds promise for treating genetic diseases.</p>
-    <h2>Effective Study Techniques</h2>
-    <ul>
-        <li>Utilize flashcards to memorize key terms and organelle functions.</li>
-        <li>Engage in group discussions to deepen understanding of complex topics.</li>
-        <li>Practice drawing and labeling diagrams of cell structures.</li>
-    </ul>
-    <h2>Conclusion</h2>
-    <p>Mastering cell biology is essential for success in IB Biology. Focus on understanding the structure and function of cells, and how these concepts apply to real-world scenarios.</p>
-    <h2>Additional Study Techniques</h2>
-    <ul>
-        <li>Use diagrams to visualize cell structures.</li>
-        <li>Practice with past IB exam questions.</li>
-        <li>Join study groups to discuss concepts.</li>
-    </ul>
-    <h2>Conclusion</h2>
-    <div style="width: 200px; height: 200px; border: 1px solid black;">
-        Insert diagram of a eukaryotic cell showing organelles.
-    </div>
-</div>
+<body data-topic-id="cell_biology">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link is-active" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link is-active" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 1 &bull; IB Biology Core</span>
+                    <h1>Cell Biology</h1>
+                    <p class="hero-subtitle">
+                        Understand the fundamental unit of life: Cell Theory, compartmentalization in eukaryotic organelles,
+                        structural differences between prokaryotes and eukaryotes, and modern cellular biotechnologies.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>Eukaryotic Animal Cell Ultrastructure</h2>
+                        <p style="margin-bottom: 0;">Labeled organelle layout showing compartmentalized synthesis, sorting, and ATP production.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 1.2</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 820 430" role="img" aria-labelledby="cell-svg-title cell-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="cell-svg-title">Labeled Eukaryotic Cell Diagram</title>
+                        <desc id="cell-svg-desc">Diagram of a eukaryotic cell labeling the plasma membrane, nucleus, rough endoplasmic reticulum, ribosomes, Golgi apparatus, and mitochondrion.</desc>
+                        <defs>
+                            <radialGradient id="cytoplasmGrad" cx="50%" cy="50%" r="55%">
+                                <stop offset="0%" stop-color="#11302a"/>
+                                <stop offset="100%" stop-color="#091a17"/>
+                            </radialGradient>
+                            <radialGradient id="nucleusGrad" cx="45%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#164e63"/>
+                                <stop offset="100%" stop-color="#0b2835"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Plasma Membrane & Cytoplasm -->
+                        <ellipse cx="400" cy="215" rx="220" ry="160" fill="url(#cytoplasmGrad)" stroke="#10b981" stroke-width="5"/>
+                        <ellipse cx="400" cy="215" rx="212" ry="152" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.55"/>
+
+                        <!-- Nucleus & Nucleolus -->
+                        <circle cx="345" cy="195" r="56" fill="url(#nucleusGrad)" stroke="#22d3ee" stroke-width="3"/>
+                        <circle cx="345" cy="195" r="51" fill="none" stroke="#22d3ee" stroke-width="1" stroke-dasharray="10 6" opacity="0.6"/>
+                        <circle cx="338" cy="192" r="19" fill="#0891b2" opacity="0.8"/>
+                        <text x="345" y="232" text-anchor="middle" fill="#a5f3fc" font-family="JetBrains Mono, monospace" font-size="11">DNA / Chromatin</text>
+
+                        <!-- Rough Endoplasmic Reticulum -->
+                        <path d="M 405 152 Q 445 145 452 175 Q 458 205 420 212 Q 452 222 444 248 Q 434 270 392 260" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M 402 168 Q 432 164 435 186 Q 438 205 408 210" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Bound Ribosomes on Rough ER -->
+                        <circle cx="424" cy="147" r="3.2" fill="#a3e635"/>
+                        <circle cx="446" cy="160" r="3.2" fill="#a3e635"/>
+                        <circle cx="451" cy="186" r="3.2" fill="#a3e635"/>
+                        <circle cx="436" cy="209" r="3.2" fill="#a3e635"/>
+                        <circle cx="446" cy="237" r="3.2" fill="#a3e635"/>
+                        <circle cx="418" cy="264" r="3.2" fill="#a3e635"/>
+
+                        <!-- Free Ribosomes -->
+                        <circle cx="255" cy="140" r="4" fill="#a3e635"/>
+                        <circle cx="268" cy="154" r="4" fill="#a3e635"/>
+                        <circle cx="246" cy="159" r="4" fill="#a3e635"/>
+                        <circle cx="290" cy="308" r="4" fill="#a3e635"/>
+                        <circle cx="305" cy="318" r="4" fill="#a3e635"/>
+
+                        <!-- Golgi Apparatus -->
+                        <g transform="translate(495, 225)">
+                            <path d="M -28 -20 Q 0 -10 28 -20" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M -34 -6 Q 0 6 34 -6" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M -30 9 Q 0 21 30 9" fill="none" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M -22 23 Q 0 33 22 23" fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+                            <circle cx="38" cy="16" r="6" fill="#fbbf24" opacity="0.85"/>
+                            <circle cx="-38" cy="-12" r="5" fill="#f59e0b" opacity="0.85"/>
+                        </g>
+
+                        <!-- Mitochondrion -->
+                        <g transform="translate(278, 258) rotate(-18)">
+                            <ellipse cx="0" cy="0" rx="46" ry="23" fill="#064e3b" stroke="#34d399" stroke-width="2.5"/>
+                            <path d="M -34 0 C -26 -14, -18 14, -10 0 C -2 -14, 6 14, 14 0 C 22 -14, 30 14, 36 0" fill="none" stroke="#a3e635" stroke-width="2.3" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Labels & Leader Lines (Left Side) -->
+                        <g font-family="Inter, sans-serif" font-size="13" fill="#ecfdf5">
+                            <!-- Free Ribosomes -->
+                            <line x1="150" y1="128" x2="246" y2="146" stroke="#a3e635" stroke-width="1.6"/>
+                            <circle cx="246" cy="146" r="3" fill="#a3e635"/>
+                            <text x="20" y="124" font-weight="700" fill="#a3e635">Ribosomes (80S)</text>
+                            <text x="20" y="142" font-size="11.5" fill="#a8c7bf">Protein synthesis (translation)</text>
+
+                            <!-- Mitochondrion -->
+                            <line x1="155" y1="262" x2="238" y2="262" stroke="#34d399" stroke-width="1.6"/>
+                            <circle cx="238" cy="262" r="3" fill="#34d399"/>
+                            <text x="20" y="256" font-weight="700" fill="#34d399">Mitochondrion</text>
+                            <text x="20" y="274" font-size="11.5" fill="#a8c7bf">Aerobic respiration &rarr; ATP</text>
+
+                            <!-- Plasma Membrane -->
+                            <line x1="168" y1="358" x2="255" y2="332" stroke="#10b981" stroke-width="1.6"/>
+                            <circle cx="255" cy="332" r="3" fill="#10b981"/>
+                            <text x="20" y="356" font-weight="700" fill="#10b981">Plasma Membrane</text>
+                            <text x="20" y="374" font-size="11.5" fill="#a8c7bf">Phospholipid bilayer transport</text>
+                        </g>
+
+                        <!-- Labels & Leader Lines (Right Side) -->
+                        <g font-family="Inter, sans-serif" font-size="13" fill="#ecfdf5">
+                            <!-- Nucleus -->
+                            <line x1="382" y1="152" x2="545" y2="78" stroke="#22d3ee" stroke-width="1.6"/>
+                            <circle cx="382" cy="152" r="3" fill="#22d3ee"/>
+                            <text x="554" y="74" font-weight="700" fill="#22d3ee">Nucleus</text>
+                            <text x="554" y="92" font-size="11.5" fill="#a8c7bf">Double envelope, DNA &amp; transcription</text>
+
+                            <!-- Rough ER -->
+                            <line x1="454" y1="184" x2="640" y2="174" stroke="#34d399" stroke-width="1.6"/>
+                            <circle cx="454" cy="184" r="3" fill="#34d399"/>
+                            <text x="648" y="170" font-weight="700" fill="#34d399">Rough ER</text>
+                            <text x="648" y="188" font-size="11.5" fill="#a8c7bf">Polypeptide folding &amp; transport</text>
+
+                            <!-- Golgi Apparatus -->
+                            <line x1="533" y1="234" x2="640" y2="275" stroke="#fbbf24" stroke-width="1.6"/>
+                            <circle cx="533" cy="234" r="3" fill="#fbbf24"/>
+                            <text x="648" y="272" font-weight="700" fill="#fbbf24">Golgi Apparatus</text>
+                            <text x="648" y="290" font-size="11.5" fill="#a8c7bf">Modifies &amp; packages into vesicles</text>
+                        </g>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Notice the secretory pathway: mRNA leaves the <strong>nucleus</strong> &rarr; translated on <strong>rough ER</strong> ribosomes &rarr; vesicles shuttle proteins to the <strong>Golgi apparatus</strong> &rarr; exocytosis at the <strong>plasma membrane</strong>.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. Cell Theory</h3>
+                        <p>All living organisms are composed of one or more cells; the cell is the smallest unit of life; and all cells arise from pre-existing cells via division.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Compartmentalization</h3>
+                        <p>Eukaryotic cells use internal membranes to separate incompatible metabolic reactions, maintain optimal pH/enzyme concentrations, and raise efficiency.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Surface Area : Volume</h3>
+                        <p>As a cell grows, volume increases faster than surface area (r&sup3; vs r&sup2;), limiting nutrient exchange and driving cell division or membrane folding.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="glass-card">
+                <h2>Prokaryotic vs. Eukaryotic Cell Comparison</h2>
+                <p>High-yield IB Paper 1 &amp; Paper 2 comparison of structural organization.</p>
+                <div class="table-scroll">
+                    <table class="bio-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Prokaryotic Cell (e.g. Bacteria)</th>
+                                <th>Eukaryotic Cell (Plant / Animal / Fungi)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>DNA Organization</strong></td>
+                                <td>Single circular naked DNA in nucleoid region; may have plasmids</td>
+                                <td>Linear chromosomes bound to histone proteins inside a nucleus</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Nucleus</strong></td>
+                                <td>Absent (no nuclear envelope)</td>
+                                <td>Present (double nuclear membrane with nuclear pores)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ribosomes</strong></td>
+                                <td>Smaller <span class="mono">70S</span> ribosomes</td>
+                                <td>Larger <span class="mono">80S</span> cytoplasmic ribosomes (<span class="mono">70S</span> inside mitochondria/chloroplasts)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Internal Organelles</strong></td>
+                                <td>No membrane-bound organelles</td>
+                                <td>Mitochondria, ER, Golgi, lysosomes, and chloroplasts (in plants/algae)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cell Division</strong></td>
+                                <td>Binary fission (asexual)</td>
+                                <td>Mitosis and meiosis using spindle microtubules</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>Don't claim prokaryotes lack DNA or ribosomes</strong>
+                        <p>Prokaryotes DO have DNA (in the nucleoid, without histones) and DO have 70S ribosomes to make proteins.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Separate "magnification" from "resolution"</strong>
+                        <p>Electron microscopes beat light microscopes primarily because shorter electron wavelengths yield far higher resolution, not just higher magnification.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Cell Theory exceptions to remember</strong>
+                        <p>Striated muscle fibers (multinucleated), giant algae (<em>Acetabularia</em>), and aseptate fungal hyphae challenge strict "one-nucleus-per-cell" assumptions.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>Stem Cell Therapy &amp; CRISPR Gene Editing</h3>
+                    <p>
+                        <strong>Therapeutic Stem Cells:</strong> Undifferentiated stem cells retain the capacity to divide and differentiate into specialized lineages. Hematopoietic stem cells treat leukemia, while embryonic/iPSC lines are researched for retinal regeneration (Stargardt's disease).
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>CRISPR-Cas9 Precision Editing:</strong> Derived from bacterial antiviral defense, CRISPR uses a guide RNA to direct Cas9 endonuclease to an exact DNA locus, enabling targeted correction of genetic mutations and disease-resistant agricultural crops.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../../index.html">
+                <span class="pager-dir">&larr; Previous</span>
+                <span class="pager-title">Study Hub Directory</span>
+            </a>
+            <a class="pager-link pager-next" href="../Molecular_Biology/index.html">
+                <span class="pager-dir">Next Topic &rarr;</span>
+                <span class="pager-title">Topic 2: Molecular Biology</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 1: Cell Biology &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>

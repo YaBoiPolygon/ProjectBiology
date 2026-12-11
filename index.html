@@ -3,30 +3,286 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IB Biology Topics</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
-        header { background: #4CAF50; color: white; padding: 10px 0; text-align: center; }
-        nav { margin: 20px; }
-        nav a { margin: 10px; text-decoration: none; color: #4CAF50; }
-        nav a:hover { text-decoration: underline; }
-        footer { text-align: center; margin-top: 20px; }
-    </style>
+    <title>IB Biology Topics — Visual Study Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>IB Biology Topics</h1>
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link is-active" href="index.html">Home</a>
+                <a class="nav-link" href="Core_Topics/Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="Core_Topics/Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="Core_Topics/Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="Core_Topics/Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="Core_Topics/Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="Core_Topics/Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
     </header>
-    <nav>
-        <a href="Core_Topics/Cell_Biology/index.html">Cell Biology</a>
-        <a href="Core_Topics/Molecular_Biology/index.html">Molecular Biology</a>
-        <a href="Core_Topics/Genetics/index.html">Genetics</a>
-        <a href="Core_Topics/Ecology/index.html">Ecology</a>
-        <a href="Core_Topics/Evolution_and_Biodiversity/index.html">Evolution and Biodiversity</a>
-        <a href="Core_Topics/Human_Physiology/index.html">Human Physiology</a>
-    </nav>
-    <footer>
-        <p>&copy; 2025 IB Biology Project</p>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link is-active" href="index.html">Home Hub</a>
+        <a class="nav-link" href="Core_Topics/Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="Core_Topics/Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="Core_Topics/Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="Core_Topics/Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="Core_Topics/Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="Core_Topics/Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <span class="eyebrow">IB Diploma Programme • Core Syllabus</span>
+            <h1>IB Biology Topics — Visual Study Guide</h1>
+            <p class="hero-subtitle">
+                Explore all six IB Biology Core Topics with labeled vector diagrams, high-yield exam comparisons,
+                common mistake alerts, and interactive self-check quizzes designed for rapid visual recall.
+            </p>
+            <div class="topic-hero-actions">
+                <a class="btn btn-primary" href="Core_Topics/Cell_Biology/index.html">Start Topic 1: Cell Biology &rarr;</a>
+            </div>
+        </section>
+
+        <section class="hub-toolbar" aria-label="Study Controls and Progress">
+            <div class="hub-tabs" role="tablist" aria-label="Hub View Switcher">
+                <button
+                    class="hub-tab is-active"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    data-hub-tab="topics"
+                >
+                    6 Core Topics
+                </button>
+                <button
+                    class="hub-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    data-hub-tab="quiz"
+                >
+                    IB Exam Recall Quiz
+                </button>
+            </div>
+
+            <div class="progress-widget" aria-live="polite">
+                <div class="progress-header">
+                    <span>Study Progress</span>
+                    <span id="progress-count" class="progress-count">0/6 Topics Reviewed</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Topics reviewed">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <section data-hub-panel="topics">
+            <div class="search-bar-wrap">
+                <span class="search-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </span>
+                <label class="sr-only" for="topic-search">Search IB Biology topics and key concepts</label>
+                <input
+                    id="topic-search"
+                    class="search-input"
+                    type="search"
+                    placeholder="Search topics or concepts (e.g. mitochondria, CRISPR, Punnett, 10%, aorta, cladogram)..."
+                    autocomplete="off"
+                >
+                <button id="search-clear" class="search-clear" type="button" hidden>Clear</button>
+            </div>
+
+            <div id="search-status" class="search-status">Showing all 6 IB Biology Core Topics</div>
+
+            <div class="topics-grid">
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Cell_Biology/index.html"
+                    data-topic-id="cell_biology"
+                    data-keywords="cell theory eukaryotic prokaryotic nucleus mitochondrion rough er golgi ribosomes plasma membrane 70s 80s stem cell crispr organelles"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 1</span>
+                            <span class="review-pill" data-review-pill="cell_biology">Not Reviewed</span>
+                        </div>
+                        <h2>Cell Biology</h2>
+                        <p>Cell Theory, ultrastructure of prokaryotic vs. eukaryotic cells, organelle roles, and stem cell &amp; CRISPR applications.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">Eukaryotic SVG</span>
+                            <span class="concept-pill">70S vs 80S</span>
+                            <span class="concept-pill">Cell Theory</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Molecular_Biology/index.html"
+                    data-topic-id="molecular_biology"
+                    data-keywords="dna rna double helix base pairing hydrogen bonds a=t g=c central dogma transcription translation mrna protein synthesis enzymes pcr"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 2</span>
+                            <span class="review-pill" data-review-pill="molecular_biology">Not Reviewed</span>
+                        </div>
+                        <h2>Molecular Biology</h2>
+                        <p>DNA double helix architecture, complementary base pairing, transcription, translation, and biotechnology tools.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">A=T &amp; G&equiv;C SVG</span>
+                            <span class="concept-pill">Central Dogma</span>
+                            <span class="concept-pill">mRNA Codons</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Genetics/index.html"
+                    data-topic-id="genetics"
+                    data-keywords="punnett square monohybrid aa 3:1 phenotype genotype meiosis crossing over prophase i haploid diploid gametes inheritance alleles"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 3</span>
+                            <span class="review-pill" data-review-pill="genetics">Not Reviewed</span>
+                        </div>
+                        <h2>Genetics</h2>
+                        <p>Mendelian inheritance ratios, Punnett squares, meiosis I &amp; II reduction division, crossing over, and genetic screening.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">Punnett 3:1 SVG</span>
+                            <span class="concept-pill">Meiosis Overview</span>
+                            <span class="concept-pill">2n &rarr; n</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Ecology/index.html"
+                    data-topic-id="ecology"
+                    data-keywords="species communities ecosystems energy pyramid 10% trophic level producers consumers food chain carbon cycle photosynthesis respiration combustion"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 4</span>
+                            <span class="review-pill" data-review-pill="ecology">Not Reviewed</span>
+                        </div>
+                        <h2>Ecology</h2>
+                        <p>Ecosystem hierarchy, 10% trophic energy transfer rule, heat losses, food chains, and global carbon flux pathways.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">10% Pyramid SVG</span>
+                            <span class="concept-pill">Carbon Cycle</span>
+                            <span class="concept-pill">Trophic Levels</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Evolution_and_Biodiversity/index.html"
+                    data-topic-id="evolution"
+                    data-keywords="cladogram phylogenetic tree clade monophyletic natural selection adaptation mutation pentadactyl limb homologous fossils biodiversity"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 5</span>
+                            <span class="review-pill" data-review-pill="evolution">Not Reviewed</span>
+                        </div>
+                        <h2>Evolution &amp; Biodiversity</h2>
+                        <p>Evidence from fossils and homologous structures, natural selection mechanisms, speciation, and cladistic branching.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">Cladogram SVG</span>
+                            <span class="concept-pill">Natural Selection</span>
+                            <span class="concept-pill">Homology</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+
+                <a
+                    class="topic-card"
+                    href="Core_Topics/Human_Physiology/index.html"
+                    data-topic-id="human_physiology"
+                    data-keywords="heart four chamber double circulation vena cava aorta pulmonary artery vein ventricle atrium digestive enzymes amylase pepsin lipase blood vessels"
+                >
+                    <div>
+                        <div class="topic-card-top">
+                            <span class="topic-code">Topic 6</span>
+                            <span class="review-pill" data-review-pill="human_physiology">Not Reviewed</span>
+                        </div>
+                        <h2>Human Physiology</h2>
+                        <p>Double circulation through the four-chambered heart, blood vessel adaptations, enzymatic digestion, and gas exchange.</p>
+                        <div class="concept-pills">
+                            <span class="concept-pill">4-Chamber Heart SVG</span>
+                            <span class="concept-pill">Digestive Enzymes</span>
+                            <span class="concept-pill">Circulation</span>
+                        </div>
+                    </div>
+                    <div class="topic-card-footer">
+                        <span>Open Study Module</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </div>
+                </a>
+            </div>
+
+            <div id="empty-search" class="empty-search" hidden>
+                <h3>No matching topics or concepts found</h3>
+                <p>Try searching for another term like <code>DNA</code>, <code>mitochondria</code>, <code>carbon</code>, or <code>aorta</code>.</p>
+                <button id="reset-search-btn" class="btn btn-primary" type="button">Show All 6 Topics</button>
+            </div>
+        </section>
+
+        <section data-hub-panel="quiz" hidden>
+            <div id="recall-quiz-root" class="quiz-panel"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>IB Biology Visual Study Guide • Static GitHub Pages Edition</p>
+            <p>Progress saved locally in your browser</p>
+        </div>
     </footer>
 </body>
 </html>

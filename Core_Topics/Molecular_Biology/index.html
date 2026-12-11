@@ -2,39 +2,252 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Molecular Biology</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 2: Molecular Biology — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<nav class="dirt-effect">
-    <a href="../../index.html">Home</a>
-    <a href="../Cell_Biology/index.html">Cell Biology</a>
-    <a href="../Genetics/index.html">Genetics</a>
-    <a href="../Ecology/index.html">Ecology</a>
-    <a href="../Evolution_and_Biodiversity/index.html">Evolution and Biodiversity</a>
-    <a href="../Human_Physiology/index.html">Human Physiology</a>
-</nav>
-    <h1>Molecular Biology</h1>
-    <h2>DNA Structure</h2>
-    <p>Structure and function of DNA, including base pairing and replication.</p>
-    <h2>RNA and Protein Synthesis</h2>
-    <p>Role of RNA in protein synthesis and the genetic code.</p>
-    <h2>Genetic Engineering</h2>
-    <p>Techniques and applications of genetic engineering, including CRISPR.</p>
-    <h2>Applications in Medicine</h2>
-    <p>Use of molecular biology in medical research and therapy.</p>
-    <h2>Key Concepts</h2>
-    <ul>
-        <li>Understanding the structure and function of nucleic acids.</li>
-        <li>Importance of proteins in biological processes.</li>
-        <li>Applications of molecular biology in biotechnology.</li>
-    </ul>
-    <h2>Conclusion</h2>
-    <p>Mastering molecular biology is essential for understanding biological systems.</p>
-    <h2>Study Techniques</h2>
-    <ul>
-        <li>Utilize diagrams to visualize molecular structures.</li>
-        <li>Practice with past IB exam questions.</li>
-        <li>Join study groups to discuss concepts.</li>
-    </ul>
+<body data-topic-id="molecular_biology">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link is-active" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link is-active" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 2 &bull; IB Biology Core</span>
+                    <h1>Molecular Biology</h1>
+                    <p class="hero-subtitle">
+                        Explore the chemistry of nucleic acids, complementary base pairing in the DNA double helix,
+                        and the Central Dogma connecting DNA transcription and mRNA translation into functional proteins.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>DNA Base Pairing (A=T, G&equiv;C) &amp; Central Dogma</h2>
+                        <p style="margin-bottom: 0;">Antiparallel DNA strands held by hydrogen bonds drive transcription into mRNA and translation into polypeptides.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 2.6 &amp; 2.7</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 840 430" role="img" aria-labelledby="mol-svg-title mol-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="mol-svg-title">DNA Base Pairing and Central Dogma Diagram</title>
+                        <desc id="mol-svg-desc">Diagram showing DNA double helix with A=T two hydrogen bonds and G=C three hydrogen bonds on the left, and the Central Dogma flow from DNA via transcription to mRNA and translation to a folded protein on the right.</desc>
+
+                        <!-- Left Panel: DNA Double Helix & Base Pairing -->
+                        <rect x="18" y="20" width="370" height="390" rx="14" fill="#0b1d19" stroke="#10b981" stroke-opacity="0.35"/>
+                        <text x="203" y="48" text-anchor="middle" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">DNA Double Helix &amp; Base Pairing</text>
+                        <text x="203" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">Antiparallel Strands (5' &rarr; 3' vs 3' &larr; 5')</text>
+
+                        <!-- Strand direction labels -->
+                        <text x="84" y="96" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">5'</text>
+                        <text x="322" y="96" text-anchor="middle" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3'</text>
+                        <text x="84" y="388" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3'</text>
+                        <text x="322" y="388" text-anchor="middle" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">5'</text>
+
+                        <!-- Sugar-Phosphate Backbones -->
+                        <line x1="84" y1="106" x2="84" y2="366" stroke="#10b981" stroke-width="6" stroke-linecap="round"/>
+                        <line x1="322" y1="106" x2="322" y2="366" stroke="#22d3ee" stroke-width="6" stroke-linecap="round"/>
+
+                        <!-- Rung 1: A = T (2 H-bonds) -->
+                        <rect x="92" y="122" width="84" height="30" rx="6" fill="#064e3b" stroke="#34d399"/>
+                        <text x="134" y="142" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">A (Adenine)</text>
+                        <line x1="180" y1="133" x2="226" y2="133" stroke="#a3e635" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="141" x2="226" y2="141" stroke="#a3e635" stroke-width="2" stroke-dasharray="4 3"/>
+                        <text x="203" y="126" text-anchor="middle" fill="#a3e635" font-family="JetBrains Mono, monospace" font-size="10">2 H-bonds</text>
+                        <rect x="230" y="122" width="84" height="30" rx="6" fill="#083344" stroke="#22d3ee"/>
+                        <text x="272" y="142" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">T (Thymine)</text>
+
+                        <!-- Rung 2: G === C (3 H-bonds) -->
+                        <rect x="92" y="184" width="84" height="30" rx="6" fill="#1e3a8a" stroke="#60a5fa"/>
+                        <text x="134" y="204" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">G (Guanine)</text>
+                        <line x1="180" y1="192" x2="226" y2="192" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="199" x2="226" y2="199" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="206" x2="226" y2="206" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <text x="203" y="186" text-anchor="middle" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="10">3 H-bonds</text>
+                        <rect x="230" y="184" width="84" height="30" rx="6" fill="#3b0764" stroke="#c084fc"/>
+                        <text x="272" y="204" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">C (Cytosine)</text>
+
+                        <!-- Rung 3: T = A -->
+                        <rect x="92" y="246" width="84" height="30" rx="6" fill="#083344" stroke="#22d3ee"/>
+                        <text x="134" y="266" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">T</text>
+                        <line x1="180" y1="257" x2="226" y2="257" stroke="#a3e635" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="265" x2="226" y2="265" stroke="#a3e635" stroke-width="2" stroke-dasharray="4 3"/>
+                        <rect x="230" y="246" width="84" height="30" rx="6" fill="#064e3b" stroke="#34d399"/>
+                        <text x="272" y="266" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">A</text>
+
+                        <!-- Rung 4: C === G -->
+                        <rect x="92" y="308" width="84" height="30" rx="6" fill="#3b0764" stroke="#c084fc"/>
+                        <text x="134" y="328" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">C</text>
+                        <line x1="180" y1="316" x2="226" y2="316" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="323" x2="226" y2="323" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <line x1="180" y1="330" x2="226" y2="330" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+                        <rect x="230" y="308" width="84" height="30" rx="6" fill="#1e3a8a" stroke="#60a5fa"/>
+                        <text x="272" y="328" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">G</text>
+
+                        <!-- Backbone Note -->
+                        <text x="203" y="366" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11.5">Covalent phosphodiester backbones (deoxyribose + phosphate)</text>
+
+                        <!-- Right Panel: Central Dogma -->
+                        <rect x="410" y="20" width="412" height="390" rx="14" fill="#0b1d19" stroke="#22d3ee" stroke-opacity="0.35"/>
+                        <text x="616" y="48" text-anchor="middle" fill="#10b981" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Central Dogma of Molecular Biology</text>
+                        <text x="616" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">DNA &rarr; mRNA &rarr; Polypeptide (Protein)</text>
+
+                        <!-- Step 1: DNA -->
+                        <rect x="446" y="92" width="340" height="62" rx="10" fill="#082422" stroke="#10b981" stroke-width="1.8"/>
+                        <text x="464" y="116" fill="#34d399" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">1. DNA Template (Nucleus)</text>
+                        <text x="464" y="138" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13">3'- T A C  G G A  C T A -5'</text>
+
+                        <!-- Arrow: Transcription -->
+                        <line x1="616" y1="156" x2="616" y2="196" stroke="#22d3ee" stroke-width="2.5"/>
+                        <polygon points="616,202 610,191 622,191" fill="#22d3ee"/>
+                        <rect x="632" y="164" width="164" height="26" rx="6" fill="#083344" stroke="#22d3ee" stroke-opacity="0.5"/>
+                        <text x="714" y="181" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Transcription (RNA Pol)</text>
+
+                        <!-- Step 2: mRNA -->
+                        <rect x="446" y="205" width="340" height="62" rx="10" fill="#0b2835" stroke="#22d3ee" stroke-width="1.8"/>
+                        <text x="464" y="229" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">2. mRNA Codons (Single Strand)</text>
+                        <text x="464" y="251" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="13">5'- A U G  C C U  G A U -3'  (U replaces T)</text>
+
+                        <!-- Arrow: Translation -->
+                        <line x1="616" y1="269" x2="616" y2="309" stroke="#a3e635" stroke-width="2.5"/>
+                        <polygon points="616,315 610,304 622,304" fill="#a3e635"/>
+                        <rect x="632" y="277" width="164" height="26" rx="6" fill="#1a2e05" stroke="#a3e635" stroke-opacity="0.5"/>
+                        <text x="714" y="294" text-anchor="middle" fill="#d9f99d" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Translation (Ribosome + tRNA)</text>
+
+                        <!-- Step 3: Protein -->
+                        <rect x="446" y="318" width="340" height="68" rx="10" fill="#132512" stroke="#a3e635" stroke-width="1.8"/>
+                        <text x="464" y="342" fill="#a3e635" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">3. Polypeptide &rarr; Folded Protein</text>
+                        <circle cx="484" cy="364" r="11" fill="#10b981"/>
+                        <text x="484" y="368" text-anchor="middle" fill="#031511" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">Met</text>
+                        <line x1="495" y1="364" x2="520" y2="364" stroke="#a3e635" stroke-width="2.5"/>
+                        <circle cx="531" cy="364" r="11" fill="#22d3ee"/>
+                        <text x="531" y="368" text-anchor="middle" fill="#031511" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">Pro</text>
+                        <line x1="542" y1="364" x2="567" y2="364" stroke="#a3e635" stroke-width="2.5"/>
+                        <circle cx="578" cy="364" r="11" fill="#fbbf24"/>
+                        <text x="578" y="368" text-anchor="middle" fill="#031511" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">Asp</text>
+                        <text x="692" y="368" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11.5">Peptide bonds</text>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Notice that <strong>A pairs with T</strong> (2 hydrogen bonds) and <strong>G pairs with C</strong> (3 hydrogen bonds) in DNA, while during transcription <strong>A on DNA pairs with U</strong> (uracil) in mRNA.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. DNA Structure &amp; Replication</h3>
+                        <p>DNA consists of antiparallel nucleotide chains. Semi-conservative replication uses helicase to unzip hydrogen bonds and DNA polymerase to synthesize complementary strands.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Transcription &amp; Translation</h3>
+                        <p>RNA polymerase builds mRNA from the DNA antisense strand. Ribosomes read mRNA triplets (codons) and match tRNA anticodons to assemble specific amino acid chains.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Enzymes &amp; Protein Function</h3>
+                        <p>A polypeptide folds into a precise 3D conformation; active site geometry dictates substrate specificity, with denaturation occurring under extreme pH or temperature.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>DNA vs. RNA differences</strong>
+                        <p>Always state all three: deoxyribose vs. ribose sugar, thymine (T) vs. uracil (U), and double-stranded vs. single-stranded.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Template (antisense) vs. coding (sense) strand</strong>
+                        <p>mRNA is complementary to the <em>antisense</em> template strand and therefore matches the <em>sense</em> strand (with U substituted for T).</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Hydrogen vs. covalent bonds</strong>
+                        <p>Hydrogen bonds join complementary bases across strands; covalent phosphodiester bonds join sugar-phosphate backbones.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>mRNA Vaccines, PCR &amp; Recombinant Insulin</h3>
+                    <p>
+                        <strong>mRNA Therapeutics:</strong> Synthetic mRNA encoding viral spike antigens instructs host ribosomes to synthesize harmless protein fragments, triggering adaptive immunity without live pathogen exposure.
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>PCR &amp; Recombinant Proteins:</strong> Heat-stable <em>Taq</em> polymerase amplifies trace DNA for forensic and diagnostic testing, while inserting the human insulin gene into <em>E. coli</em> plasmids enables safe, scalable diabetes therapy.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../Cell_Biology/index.html">
+                <span class="pager-dir">&larr; Previous Topic</span>
+                <span class="pager-title">Topic 1: Cell Biology</span>
+            </a>
+            <a class="pager-link pager-next" href="../Genetics/index.html">
+                <span class="pager-dir">Next Topic &rarr;</span>
+                <span class="pager-title">Topic 3: Genetics</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 2: Molecular Biology &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>

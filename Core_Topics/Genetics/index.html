@@ -2,37 +2,244 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Genetics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 3: Genetics — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<nav class="dirt-effect">
-    <a href="../../index.html">Home</a>
-    <a href="../Cell_Biology/index.html">Cell Biology</a>
-    <a href="../Molecular_Biology/index.html">Molecular Biology</a>
-    <a href="../Ecology/index.html">Ecology</a>
-    <a href="../Evolution_and_Biodiversity/index.html">Evolution and Biodiversity</a>
-    <a href="../Human_Physiology/index.html">Human Physiology</a>
-</nav>
-    <h1>Genetics</h1>
-    <h2>Genetic Inheritance</h2>
-    <p>Understanding of gametes and fertilization processes.</p>
-    <h2>Genetic Engineering</h2>
-    <p>Techniques and applications of genetic engineering.</p>
-    <h2>Applications in Medicine</h2>
-    <p>Use of genetics in medical research and therapy.</p>
-    <h2>Key Concepts</h2>
-    <ul>
-        <li>Understanding inheritance patterns.</li>
-        <li>Importance of genetic diversity.</li>
-        <li>Applications of genetics in biotechnology.</li>
-    </ul>
-    <h2>Conclusion</h2>
-    <p>Mastering genetics is essential for understanding biological systems.</p>
-    <h2>Study Techniques</h2>
-    <ul>
-        <li>Utilize diagrams to visualize genetic crosses.</li>
-        <li>Practice with past IB exam questions.</li>
-        <li>Join study groups to discuss concepts.</li>
-    </ul>
+<body data-topic-id="genetics">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link is-active" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link is-active" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 3 &bull; IB Biology Core</span>
+                    <h1>Genetics</h1>
+                    <p class="hero-subtitle">
+                        Master chromosomes, reduction division in meiosis, crossing over, Mendelian monohybrid
+                        inheritance ratios, and modern genetic screening technologies.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>Punnett Square (Aa &times; Aa) &amp; Meiosis Overview</h2>
+                        <p style="margin-bottom: 0;">Predicting 3:1 dominant-to-recessive phenotypic ratios alongside diploid-to-haploid gamete formation.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 3.3 &amp; 3.4</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 840 430" role="img" aria-labelledby="gen-svg-title gen-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="gen-svg-title">Punnett Square and Meiosis Overview Diagram</title>
+                        <desc id="gen-svg-desc">Left panel shows an Aa by Aa Punnett square yielding 1 AA, 2 Aa, and 1 aa genotypes with a 3:1 phenotype ratio. Right panel outlines meiosis from a 2n=4 diploid cell through Meiosis I homologous separation and Meiosis II sister chromatid separation to four n=2 haploid gametes.</desc>
+
+                        <!-- Left Panel: Punnett Square -->
+                        <rect x="18" y="20" width="382" height="390" rx="14" fill="#0b1d19" stroke="#10b981" stroke-opacity="0.35"/>
+                        <text x="209" y="48" text-anchor="middle" fill="#22d3ee" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Monohybrid Cross: Aa &times; Aa</text>
+                        <text x="209" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">A = Dominant allele &bull; a = Recessive allele</text>
+
+                        <!-- Gamete Headers -->
+                        <text x="195" y="106" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700">A</text>
+                        <text x="295" y="106" text-anchor="middle" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700">a</text>
+                        <text x="115" y="170" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700">A</text>
+                        <text x="115" y="260" text-anchor="middle" fill="#fbbf24" font-family="JetBrains Mono, monospace" font-size="17" font-weight="700">a</text>
+
+                        <!-- Grid Cells -->
+                        <!-- AA -->
+                        <rect x="145" y="122" width="100" height="86" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+                        <text x="195" y="164" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700">AA</text>
+                        <text x="195" y="186" text-anchor="middle" fill="#a7f3d0" font-family="Inter, sans-serif" font-size="11">Dominant (25%)</text>
+
+                        <!-- Aa (top right) -->
+                        <rect x="245" y="122" width="100" height="86" rx="8" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="295" y="164" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700">Aa</text>
+                        <text x="295" y="186" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11">Dominant (25%)</text>
+
+                        <!-- Aa (bottom left) -->
+                        <rect x="145" y="208" width="100" height="86" rx="8" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="195" y="250" text-anchor="middle" fill="#ecfdf5" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700">Aa</text>
+                        <text x="195" y="272" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11">Dominant (25%)</text>
+
+                        <!-- aa -->
+                        <rect x="245" y="208" width="100" height="86" rx="8" fill="#3f1d28" stroke="#fb7185" stroke-width="2"/>
+                        <text x="295" y="250" text-anchor="middle" fill="#ffe4e6" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700">aa</text>
+                        <text x="295" y="272" text-anchor="middle" fill="#fecdd3" font-family="Inter, sans-serif" font-size="11">Recessive (25%)</text>
+
+                        <!-- Ratio Summary Box -->
+                        <rect x="44" y="316" width="330" height="74" rx="10" fill="#071513" stroke="#10b981" stroke-opacity="0.4"/>
+                        <text x="209" y="342" text-anchor="middle" fill="#a3e635" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">Phenotype Ratio: 3 Dominant : 1 Recessive</text>
+                        <text x="209" y="366" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="12">Genotype Ratio: 1 AA : 2 Aa : 1 aa</text>
+
+                        <!-- Right Panel: Meiosis Overview -->
+                        <rect x="418" y="20" width="404" height="390" rx="14" fill="#0b1d19" stroke="#22d3ee" stroke-opacity="0.35"/>
+                        <text x="620" y="48" text-anchor="middle" fill="#10b981" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">Chromosome Reduction in Meiosis</text>
+                        <text x="620" y="68" text-anchor="middle" fill="#a8c7bf" font-family="JetBrains Mono, monospace" font-size="11.5">Diploid (2n) &rarr; 4 genetically distinct Haploid (n) gametes</text>
+
+                        <!-- Diploid Parent Cell -->
+                        <circle cx="620" cy="122" r="38" fill="#092722" stroke="#10b981" stroke-width="2.2"/>
+                        <!-- Chromosomes inside 2n cell -->
+                        <path d="M 603 108 L 613 136 M 613 108 L 603 136" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 627 108 L 637 136 M 637 108 L 627 136" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+                        <text x="724" y="118" fill="#ecfdf5" font-family="Inter, sans-serif" font-size="12" font-weight="700">Diploid (2n)</text>
+                        <text x="724" y="135" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">DNA replicated</text>
+
+                        <!-- Meiosis I Arrows -->
+                        <line x1="600" y1="160" x2="544" y2="205" stroke="#22d3ee" stroke-width="2"/>
+                        <line x1="640" y1="160" x2="696" y2="205" stroke="#22d3ee" stroke-width="2"/>
+                        <rect x="524" y="168" width="192" height="22" rx="6" fill="#083344"/>
+                        <text x="620" y="183" text-anchor="middle" fill="#a5f3fc" font-family="JetBrains Mono, monospace" font-size="10.5">Meiosis I (Crossing over + 2n&rarr;n)</text>
+
+                        <!-- Two Haploid Cells after Meiosis I -->
+                        <circle cx="534" cy="236" r="28" fill="#082834" stroke="#22d3ee" stroke-width="2"/>
+                        <path d="M 527 224 L 541 248 M 541 224 L 527 248" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+
+                        <circle cx="706" cy="236" r="28" fill="#082834" stroke="#22d3ee" stroke-width="2"/>
+                        <path d="M 699 224 L 713 248 M 713 224 L 699 248" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+
+                        <!-- Meiosis II Arrows -->
+                        <line x1="520" y1="264" x2="480" y2="306" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="548" y1="264" x2="574" y2="306" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="692" y1="264" x2="666" y2="306" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="720" y1="264" x2="760" y2="306" stroke="#a3e635" stroke-width="2"/>
+                        <rect x="524" y="274" width="192" height="22" rx="6" fill="#1a2e05"/>
+                        <text x="620" y="289" text-anchor="middle" fill="#d9f99d" font-family="JetBrains Mono, monospace" font-size="10.5">Meiosis II (Sister chromatids split)</text>
+
+                        <!-- Four Haploid Gametes -->
+                        <circle cx="476" cy="336" r="22" fill="#122714" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="476" y1="325" x2="476" y2="347" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+
+                        <circle cx="574" cy="336" r="22" fill="#122714" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="574" y1="325" x2="574" y2="347" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+
+                        <circle cx="666" cy="336" r="22" fill="#122714" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="666" y1="325" x2="666" y2="347" stroke="#a3e635" stroke-width="3" stroke-linecap="round"/>
+
+                        <circle cx="764" cy="336" r="22" fill="#122714" stroke="#a3e635" stroke-width="2"/>
+                        <line x1="764" y1="325" x2="764" y2="347" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+
+                        <text x="620" y="384" text-anchor="middle" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="12">4 Haploid (n) Gametes &mdash; independent assortment + chiasmata</text>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Crossing over in <strong>Prophase I</strong> and random orientation of bivalents in <strong>Metaphase I</strong> produce genetic variation across haploid gametes before fertilization.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. Genes &amp; Alleles</h3>
+                        <p>A gene is a heritable factor occupying a specific chromosome locus; alleles are alternative sequence variants of that gene differing by one or more bases.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Meiosis &amp; Non-Disjunction</h3>
+                        <p>Meiosis halves chromosome number from 2n to n. Failure of homologous pairs or sister chromatids to separate (non-disjunction) causes aneuploidies such as Trisomy 21.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Inheritance Patterns</h3>
+                        <p>Complete dominance yields 3:1 monohybrid phenotypes, whereas codominance (e.g. ABO blood groups) and sex-linked loci (X-linked recessive) modify ratios.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>Always state the Punnett key and gamete alleles</strong>
+                        <p>IB markschemes award explicit marks for defining symbols (e.g. A = normal, a = affected) and clearly labeling parental gametes outside the grid.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Phenotype vs. genotype ratios</strong>
+                        <p>For Aa &times; Aa, the <em>genotypic</em> ratio is 1 AA : 2 Aa : 1 aa, while the <em>phenotypic</em> ratio under complete dominance is 3 : 1.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Reduction division happens in Meiosis I</strong>
+                        <p>Chromosome number halves during Anaphase I (separation of homologous chromosomes), not Meiosis II.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>Genetic Screening, Karyotyping &amp; DNA Profiling</h3>
+                    <p>
+                        <strong>Prenatal Karyotyping:</strong> Cells collected via amniocentesis or chorionic villus sampling are arrested in metaphase to inspect chromosome number and detect trisomies.
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>STR DNA Profiling:</strong> Short tandem repeats amplified by PCR and separated by gel electrophoresis enable forensic identification, paternity testing, and conservation pedigree tracking.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../Molecular_Biology/index.html">
+                <span class="pager-dir">&larr; Previous Topic</span>
+                <span class="pager-title">Topic 2: Molecular Biology</span>
+            </a>
+            <a class="pager-link pager-next" href="../Ecology/index.html">
+                <span class="pager-dir">Next Topic &rarr;</span>
+                <span class="pager-title">Topic 4: Ecology</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 3: Genetics &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>

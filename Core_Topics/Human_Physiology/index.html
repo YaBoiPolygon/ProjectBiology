@@ -2,32 +2,270 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <link rel="stylesheet" href="../../styles.css">
-    <title>Human Physiology</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic 6: Human Physiology — IB Biology Visual Study Guide</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <script src="../../app.js" defer></script>
 </head>
-<body>
-    <h1>Human Physiology</h1>
-    <h2>Digestive System</h2>
-    <p>Structure and function, including the role of enzymes.</p>
-    <h2>Blood System</h2>
-    <p>Structure and function of arteries, veins, and capillaries.</p>
-    <div style="width: 200px; height: 200px; border: 1px solid black;">
-        Insert diagram of the human circulatory system.
-    </div>
-    <h2>Key Concepts</h2>
-    <ul>
-        <li>Digestion and absorption processes.</li>
-        <li>Structure and function of the heart and circulatory system.</li>
-        <li>Gas exchange in the lungs.</li>
-        <li>Hormonal regulation and reproduction.</li>
-    </ul>
-    <h2>Applications</h2>
-    <p>Understanding human physiology is essential for medical fields and health sciences.</p>
-    <h2>Study Techniques</h2>
-    <ul>
-        <li>Use diagrams to illustrate body systems.</li>
-        <li>Review case studies on physiological processes.</li>
-        <li>Practice with past IB exam questions on human physiology.</li>
-    </ul>
+<body data-topic-id="human_physiology">
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand-link" href="../../index.html">
+                <span class="brand-mark">BIO</span>
+                <span>IB Biology Guide</span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a class="nav-link" href="../../index.html">Home</a>
+                <a class="nav-link" href="../Cell_Biology/index.html">Cell Biology</a>
+                <a class="nav-link" href="../Molecular_Biology/index.html">Molecular Biology</a>
+                <a class="nav-link" href="../Genetics/index.html">Genetics</a>
+                <a class="nav-link" href="../Ecology/index.html">Ecology</a>
+                <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">Evolution</a>
+                <a class="nav-link is-active" href="../Human_Physiology/index.html">Human Physiology</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer">
+                <span>Menu</span>
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-drawer-backdrop" aria-hidden="true"></div>
+    <aside id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-drawer-title">Core Topics Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close navigation menu">&times;</button>
+        </div>
+        <a class="nav-link" href="../../index.html">Home Hub</a>
+        <a class="nav-link" href="../Cell_Biology/index.html">1. Cell Biology</a>
+        <a class="nav-link" href="../Molecular_Biology/index.html">2. Molecular Biology</a>
+        <a class="nav-link" href="../Genetics/index.html">3. Genetics</a>
+        <a class="nav-link" href="../Ecology/index.html">4. Ecology</a>
+        <a class="nav-link" href="../Evolution_and_Biodiversity/index.html">5. Evolution &amp; Biodiversity</a>
+        <a class="nav-link is-active" href="../Human_Physiology/index.html">6. Human Physiology</a>
+    </aside>
+
+    <main class="page-main">
+        <section class="hero-panel">
+            <div class="topic-hero-top">
+                <div class="topic-hero-copy">
+                    <span class="eyebrow">Topic 6 &bull; IB Biology Core</span>
+                    <h1>Human Physiology</h1>
+                    <p class="hero-subtitle">
+                        Connect organ structure to physiological function across human double circulation,
+                        enzymatic digestion and villus absorption, gas exchange, and homeostatic signaling.
+                    </p>
+                </div>
+                <div class="topic-hero-actions">
+                    <button class="btn btn-reviewed js-review-toggle" type="button" aria-pressed="false">
+                        Mark Topic Reviewed
+                    </button>
+                    <a class="btn" href="../../index.html">&larr; Study Hub</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-stack">
+            <section class="diagram-section">
+                <div class="diagram-header">
+                    <div>
+                        <h2>Four-Chambered Heart &amp; Double Circulation</h2>
+                        <p style="margin-bottom: 0;">Anatomical view (viewer's left = patient's right): pulmonary circuit vs. high-pressure systemic circuit.</p>
+                    </div>
+                    <span class="diagram-tag">SVG Diagram &bull; Topic 6.2</span>
+                </div>
+                <div class="svg-frame">
+                    <svg viewBox="0 0 840 450" role="img" aria-labelledby="heart-svg-title heart-svg-desc" xmlns="http://www.w3.org/2000/svg">
+                        <title id="heart-svg-title">4-Chamber Human Heart and Double Circulation Diagram</title>
+                        <desc id="heart-svg-desc">Diagram of the 4-chamber human heart and double circulation showing deoxygenated blood entering from the vena cava into the right atrium and right ventricle, pumped via the pulmonary artery to the lungs, returning oxygenated through the pulmonary vein into the left atrium and thick-walled left ventricle, and exiting through the aorta to body tissues.</desc>
+
+                        <!-- Lungs (Top) -->
+                        <rect x="305" y="18" width="230" height="58" rx="14" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+                        <text x="420" y="44" text-anchor="middle" fill="#ecfeff" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">Lungs (Pulmonary Capillaries)</text>
+                        <text x="420" y="62" text-anchor="middle" fill="#a5f3fc" font-family="Inter, sans-serif" font-size="11">CO&#8322; out &bull; O&#8322; in (Gas exchange)</text>
+
+                        <!-- Body Tissues (Bottom) -->
+                        <rect x="305" y="374" width="230" height="58" rx="14" fill="#132512" stroke="#a3e635" stroke-width="2"/>
+                        <text x="420" y="400" text-anchor="middle" fill="#f7fee7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">Body Tissues (Systemic)</text>
+                        <text x="420" y="418" text-anchor="middle" fill="#d9f99d" font-family="Inter, sans-serif" font-size="11">O&#8322; &amp; nutrients delivered</text>
+
+                        <!-- Heart Outer Shell -->
+                        <rect x="278" y="122" width="284" height="206" rx="28" fill="#121e1c" stroke="#10b981" stroke-opacity="0.4" stroke-width="2"/>
+
+                        <!-- Right Atrium (RA) - Patient's Right (Viewer's Left) -->
+                        <rect x="296" y="138" width="114" height="72" rx="12" fill="#0e294b" stroke="#60a5fa" stroke-width="2.2"/>
+                        <text x="353" y="171" text-anchor="middle" fill="#dbeafe" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">RA</text>
+                        <text x="353" y="190" text-anchor="middle" fill="#93c5fd" font-family="Inter, sans-serif" font-size="11">Right Atrium</text>
+
+                        <!-- Right Ventricle (RV) -->
+                        <rect x="296" y="224" width="114" height="86" rx="12" fill="#0e294b" stroke="#60a5fa" stroke-width="2.2"/>
+                        <text x="353" y="264" text-anchor="middle" fill="#dbeafe" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">RV</text>
+                        <text x="353" y="283" text-anchor="middle" fill="#93c5fd" font-family="Inter, sans-serif" font-size="11">Right Ventricle</text>
+
+                        <!-- Left Atrium (LA) - Patient's Left (Viewer's Right) -->
+                        <rect x="430" y="138" width="114" height="72" rx="12" fill="#4c1122" stroke="#fb7185" stroke-width="2.2"/>
+                        <text x="487" y="171" text-anchor="middle" fill="#ffe4e6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">LA</text>
+                        <text x="487" y="190" text-anchor="middle" fill="#fda4af" font-family="Inter, sans-serif" font-size="11">Left Atrium</text>
+
+                        <!-- Left Ventricle (LV) - Thicker Wall -->
+                        <rect x="430" y="224" width="114" height="86" rx="12" fill="#4c1122" stroke="#fb7185" stroke-width="5.5"/>
+                        <text x="487" y="264" text-anchor="middle" fill="#ffe4e6" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">LV</text>
+                        <text x="487" y="283" text-anchor="middle" fill="#fda4af" font-family="Inter, sans-serif" font-size="11">Thick Muscle Wall</text>
+
+                        <!-- AV Valve Arrows -->
+                        <line x1="353" y1="204" x2="353" y2="230" stroke="#93c5fd" stroke-width="2.5"/>
+                        <polygon points="353,234 348,225 358,225" fill="#93c5fd"/>
+                        <line x1="487" y1="204" x2="487" y2="230" stroke="#fda4af" stroke-width="2.5"/>
+                        <polygon points="487,234 482,225 492,225" fill="#fda4af"/>
+
+                        <!-- Vessel 1: Vena Cava (Body -> RA) -->
+                        <path d="M 305 403 L 190 403 L 190 174 L 288 174" fill="none" stroke="#60a5fa" stroke-width="4"/>
+                        <polygon points="295,174 285,168 285,180" fill="#60a5fa"/>
+                        <text x="174" y="294" text-anchor="end" fill="#93c5fd" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">Vena Cava</text>
+                        <text x="174" y="312" text-anchor="end" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">Deoxygenated blood from body</text>
+
+                        <!-- Vessel 2: Pulmonary Artery (RV -> Lungs) -->
+                        <path d="M 296 268 L 236 268 L 236 47 L 297 47" fill="none" stroke="#38bdf8" stroke-width="4"/>
+                        <polygon points="304,47 294,41 294,53" fill="#38bdf8"/>
+                        <text x="220" y="102" text-anchor="end" fill="#38bdf8" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">Pulmonary Artery</text>
+                        <text x="220" y="120" text-anchor="end" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">Deoxygenated to lungs</text>
+
+                        <!-- Vessel 3: Pulmonary Vein (Lungs -> LA) -->
+                        <path d="M 535 47 L 606 47 L 606 174 L 552 174" fill="none" stroke="#fb7185" stroke-width="4"/>
+                        <polygon points="545,174 555,168 555,180" fill="#fb7185"/>
+                        <text x="622" y="102" fill="#fda4af" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">Pulmonary Vein</text>
+                        <text x="622" y="120" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">Oxygenated from lungs</text>
+
+                        <!-- Vessel 4: Aorta (LV -> Body) -->
+                        <path d="M 544 268 L 650 268 L 650 403 L 543 403" fill="none" stroke="#f43f5e" stroke-width="4.5"/>
+                        <polygon points="536,403 546,397 546,409" fill="#f43f5e"/>
+                        <text x="666" y="294" fill="#fb7185" font-family="Space Grotesk, sans-serif" font-size="13.5" font-weight="700">Aorta</text>
+                        <text x="666" y="312" fill="#a8c7bf" font-family="Inter, sans-serif" font-size="11">High-pressure oxygenated to body</text>
+                    </svg>
+                </div>
+                <p class="diagram-caption">
+                    Notice the exception: the <strong>pulmonary artery</strong> carries <em>deoxygenated</em> blood away from the heart, while the <strong>pulmonary vein</strong> returns <em>oxygenated</em> blood to the left atrium.
+                </p>
+            </section>
+
+            <section class="glass-card">
+                <h2>Key Concepts</h2>
+                <div class="three-col-grid">
+                    <div class="concept-card">
+                        <h3>1. Blood Vessels &amp; Circulation</h3>
+                        <p>Arteries have thick elastic/muscular walls to withstand high pulsatile pressure; veins have valves and wide lumens; single-cell-thick capillaries enable rapid diffusion.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>2. Digestion &amp; Absorption</h3>
+                        <p>Enzymes hydrolyze macromolecules into soluble monomers (monosaccharides, amino acids, fatty acids) absorbed across microvilli in the small intestine.</p>
+                    </div>
+                    <div class="concept-card">
+                        <h3>3. Gas Exchange &amp; Homeostasis</h3>
+                        <p>Type I pneumocytes provide a thin alveolar surface for O&#8322;/CO&#8322; diffusion, while Type II pneumocytes secrete surfactant to prevent alveolar collapse.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="glass-card">
+                <h2>Digestive Enzymes Summary</h2>
+                <p>Key hydrolytic enzymes tested across IB Biology Topic 6.1.</p>
+                <div class="table-scroll">
+                    <table class="bio-table">
+                        <thead>
+                            <tr>
+                                <th>Enzyme</th>
+                                <th>Source</th>
+                                <th>Substrate &rarr; Product</th>
+                                <th>Optimal pH &amp; Site</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Salivary / Pancreatic Amylase</strong></td>
+                                <td>Salivary glands, Pancreas</td>
+                                <td>Starch (amylose) &rarr; Maltose</td>
+                                <td><span class="mono">pH ~7–8</span> (Mouth &amp; Small intestine)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pepsin (Endopeptidase)</strong></td>
+                                <td>Gastric chief cells</td>
+                                <td>Polypeptides &rarr; Shorter peptides</td>
+                                <td><span class="mono">pH ~1.5–2</span> (Stomach, activated by HCl)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Trypsin (Endopeptidase)</strong></td>
+                                <td>Pancreas</td>
+                                <td>Polypeptides &rarr; Shorter peptides</td>
+                                <td><span class="mono">pH ~8</span> (Small intestine lumen)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pancreatic Lipase</strong></td>
+                                <td>Pancreas</td>
+                                <td>Triglycerides &rarr; Fatty acids + Glycerol</td>
+                                <td><span class="mono">pH ~7.5–8</span> (Small intestine, aided by bile)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Maltase</strong></td>
+                                <td>Epithelial brush border</td>
+                                <td>Maltose &rarr; Glucose + Glucose</td>
+                                <td><span class="mono">pH ~7–8</span> (Small intestine microvilli)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="callout-grid">
+                <div class="tip-box">
+                    <span class="eyebrow eyebrow-cyan">IB Exam Tips &amp; Common Mistakes</span>
+                    <div class="mistake-item">
+                        <strong>Define arteries and veins by direction, not oxygen</strong>
+                        <p>Arteries always carry blood <em>away</em> from the heart; veins always return blood <em>to</em> the heart. Pulmonary vessels reverse the usual oxygen status.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Bile is NOT an enzyme</strong>
+                        <p>Bile salts emulsify large lipid droplets into smaller micelles, increasing surface area for lipase without breaking ester bonds themselves.</p>
+                    </div>
+                    <div class="mistake-item">
+                        <strong>Myogenic heartbeat control</strong>
+                        <p>The sinoatrial (SA) node initiates cardiac contraction intrinsically; nerves (sympathetic/vagus) and epinephrine modulate rate, not initiation.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <span class="eyebrow eyebrow-lime">Real-World Applications</span>
+                    <h3>Cardiovascular Diagnostics &amp; Enzyme Replacement</h3>
+                    <p>
+                        <strong>Coronary Bypass &amp; ECG Monitoring:</strong> Measuring arterial blood pressure and electrocardiogram waveforms diagnoses arrhythmias and coronary artery occlusions early.
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <strong>Pancreatic Enzyme Therapy:</strong> Patients with cystic fibrosis or exocrine pancreatic insufficiency take enteric-coated amylase, lipase, and protease capsules so digestion proceeds safely past stomach acid.
+                    </p>
+                </div>
+            </section>
+
+            <section id="topic-quiz-root" class="quiz-panel"></section>
+        </div>
+
+        <nav class="topic-pager" aria-label="Topic Navigation">
+            <a class="pager-link" href="../Evolution_and_Biodiversity/index.html">
+                <span class="pager-dir">&larr; Previous Topic</span>
+                <span class="pager-title">Topic 5: Evolution &amp; Biodiversity</span>
+            </a>
+            <a class="pager-link pager-next" href="../../index.html">
+                <span class="pager-dir">Completed Core &rarr;</span>
+                <span class="pager-title">Back to Study Hub</span>
+            </a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>Topic 6: Human Physiology &bull; IB Biology Visual Study Guide</p>
+            <p><a href="../../index.html">Return to Study Hub</a></p>
+        </div>
+    </footer>
 </body>
 </html>
